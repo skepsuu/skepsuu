@@ -7,7 +7,7 @@
   
   drawn by oomf [@timidcandle](https://github.com/timidcandle) love u Ivan 
 
-<img src="https://i.postimg.cc/sDXPgPWm/1796558130044.jpg" alt="art by OOMF AKA @Timidcandle ON GH I LOVE HIM">
+<img src="https://i.postimg.cc/rpyndVmd/New-board9-edit-367565053102076.png" alt="art by OOMF AKA @Timidcandle ON GH I LOVE HIM">
 </p>
 
 <p align="center">
@@ -28,3 +28,8 @@ $\color{#602D62}{\text{heyy~}}$
   </details>
 </div>
 
+<div align="center">
+<table><tr><td>
+<img src="https://i.postimg.cc/g2s4bCKC/6bvk2bq-1.png" alt="me and friends"height="300">
+  
+[Ivan](https://github.com/timidcandle) [kat](https://gitHub.com/yaoikat) [womp](https://GitHub.com/d3ff97) [Mel](https://GitHub.com/DlRKJAKE) [Rick](https://GitHub.com/plut0sfork) [Maurice](https://GitHub.com/acornitrane) AND DAVEBOT
