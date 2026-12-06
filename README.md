@@ -1,9 +1,13 @@
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=yourname.visitor-badge&left_text=%20assbloods&left_color=%234e1b66&right_color=%231a1414&" alt="visitor badge">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=yourname.visitor-badge&left_text=%20cuties&left_color=%234e1b66&right_color=%231a1414&" alt="visitor badge">
 </p>
 
+
 <p align ="center">
-<img src="https://i.postimg.cc/BvLLCyxd/Untitled638-20261127043803.png" alt="art by stimpry on Tumblr">
+  
+  drawn by oomf [@timidcandle](https://github.com/timidcandle) love u Ivan 
+
+<img src="https://i.postimg.cc/sDXPgPWm/1796558130044.jpg" alt="art by OOMF AKA @Timidcandle ON GH I LOVE HIM">
 </p>
 
 <p align="center">
