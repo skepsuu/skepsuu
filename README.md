@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1190986590735048739/1583915458690818058/Untitled651_20261220002355.png?ex=6b281fb9&is=6b26ce39&hm=e0d0cf388dd62a34bcf3780c343a40fc61a3a01da0723ff09411044ca02b50dc&">
-  <img src="https://cdn.discordapp.com/attachments/1190986590735048739/1583913694792785960/Untitled650_20261219224133.png?ex=6b281e14&is=6b26cc94&hm=602c6976d76c091f4e1faa37fe6355e6b148a4db4c0329c904a8bdcadf05e9b5&">
-  <img src="https://cdn.discordapp.com/attachments/1190986590735048739/1583915449438179471/Untitled652_20261220003154.png?ex=6b281fb6&is=6b26ce36&hm=5b5a8094bb6159d1a3cf83e2f8c5cd6b977803397dd09f0e3d6634f48be08f9b&">
+  <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/sftmH2KD/Untitled651-20261220002355.png' border='0' alt='Untitled651-20261220002355'></a>
+  <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/tTsd20x5/Untitled650-20261219224133.png' border='0' alt='Untitled650-20261219224133'></a>
+  <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/yNP0V1Fy/Untitled652-20261220003154.png' border='0' alt='Untitled652-20261220003154'></a>
   <br>
 </p>
 <p align="center">
   $${\color{#64225E}Skep \space \color{#401A51}ㅤor \space \color{#321B4E}ㅤAngel}$$ㅤㅤ$${\color{#321B4E}6teen \space \color{#401A51}ㅤENTP \space \color{#64225E}ㅤsp/sx 784}$$
 </p>
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1190986590735048739/1583915449438179471/Untitled652_20261220003154.png?ex=6b281fb6&is=6b26ce36&hm=5b5a8094bb6159d1a3cf83e2f8c5cd6b977803397dd09f0e3d6634f48be08f9b&">
+  <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/yNP0V1Fy/Untitled652-20261220003154.png' border='0' alt='Untitled652-20261220003154'></a>
 </p>
 <p align="center">
 
@@ -20,5 +20,5 @@
 
 </a>
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/1190986590735048739/1583915528626503690/Untitled645_20261217224125.png?ex=6b281fc9&is=6b26ce49&hm=254bd74d4e1ab7a5190ecd6e75750be5bdba25bf1d23d2aecf1e4358aa20664d&">
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/9039bDV0/Untitled645-20261217224125.png' border='0' alt='Untitled645-20261217224125'></a>
 </p>
